@@ -1,84 +1,86 @@
 <div align="center">
 
-  <!-- ================= BANNER ================= -->
-  <img src="./banner.svg" width="100%" alt="Lino Enrique Sánchez Bernal - Full Stack Software Engineer" />
+  <!-- ================== BANNER ================== -->
+  <img src="./banner.svg" width="100%" alt="Lino Enrique Sánchez Bernal - Full Stack Software Developer" />
 
   <br/><br/>
 
-  <!-- ================= TYPING EFFECT ================= -->
+  <!-- ================== CONTACTO ================== -->
   <a href="https://github.com/xbernxxl">
-    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=2000&pause=800&color=00E5FF&center=true&vCenter=true&width=750&height=45&lines=%E2%9A%A1+FULL+STACK+SOFTWARE+ENGINEER;%F0%9F%90%8D+FASTAPI+%2B+PYTHON+%2B+NODE.JS;%E2%9C%A8+VUE.JS+3+(COMPOSITION+API)+%2B+ANGULAR;%F0%9F%97%BA%EF%B8%8F+GIS+%26+GEOLOCATION+(LEAFLET);%F0%9F%90%B3+DOCKER+%26+CLOUD+ARCHITECTURE" alt="Typing SVG" />
+    <img src="https://img.shields.io/badge/GITHUB-XBERNXXL-0B131E?style=for-the-badge&logo=github&logoColor=00E5FF" alt="GitHub" />
   </a>
-
-  <br/><br/>
-
-  <!-- ================= BADGES & SOCIALS ================= -->
-  <a href="https://linkedin.com/in/lino-sanchez" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-007ACC?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="mailto:bernalsanchezlinoenrique@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-CONTACT_ME-00E5FF?style=for-the-badge&logo=gmail&logoColor=050D17" alt="Email" />
   </a>
-  &nbsp;
-  <a href="https://github.com/xbernxxl" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-xbernxxl-08182B?style=for-the-badge&logo=github&logoColor=00E5FF" alt="GitHub" />
-  </a>
-  &nbsp;
-  <a href="mailto:lino.sanchez.bernal@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-00E5FF?style=for-the-badge&logo=gmail&logoColor=040D1A" alt="Email" />
+  <a href="https://www.linkedin.com">
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" />
   </a>
 
 </div>
-
-<br/>
-
-<!-- ================= WAVE DIVIDER ================= -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00e5ff,040d1a&height=65&section=header" width="100%" />
 
 ---
 
-<!-- ================= SOBRE MÍ (DEV HUD & MATRIX) ================= -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=030d1a&stroke=00e5ff&strokeWidth=1.5&height=40&text=⚡%20PROFILE%20SYSTEM%20::%20DEVELOPER_INFO&fontSize=16&fontColor=00e5ff&fontAlignY=65" width="100%" />
+  <h3>⚡ PROFILE SYSTEM :: DEVELOPER_INFO</h3>
 </div>
 
-<br/>
-
-<div align="center">
-
-| 🧬 **NÚCLEO TÉCNICO** | 🛡️ **ARQUITECTURA** | 🗺️ **GIS & VISIÓN** | 🚀 **DEVOPS** |
-| :---: | :---: | :---: | :---: |
-| `FastAPI • Python` | `Clean Architecture` | `Leaflet Spatial Maps` | `Docker Containers` |
-| `Vue 3 • Pinia` | `SOLID & Defensive` | `OpenStreetMap Engine` | `Linux Environments` |
-| `TypeScript • Node` | `High Concurrency` | `Face-API.js AI Vision` | `CI/CD & Deployment` |
-
-</div>
+<table align="center" width="100%">
+  <thead>
+    <tr>
+      <th align="center">🧬 NÚCLEO TÉCNICO</th>
+      <th align="center">🛡️ ARQUITECTURA &amp; APIs</th>
+      <th align="center">🗄️ BASES DE DATOS</th>
+      <th align="center">🚀 DEVOPS &amp; FLUJO</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><code>Vue.js • PrimeVue</code></td>
+      <td align="center"><code>RESTful APIs Design</code></td>
+      <td align="center"><code>MariaDB • PostgreSQL</code></td>
+      <td align="center"><code>Docker &amp; Compose</code></td>
+    </tr>
+    <tr>
+      <td align="center"><code>Node.js • Express</code></td>
+      <td align="center"><code>Clean &amp; Modular Code</code></td>
+      <td align="center"><code>MySQL • SQL Server</code></td>
+      <td align="center"><code>Linux Administration</code></td>
+    </tr>
+    <tr>
+      <td align="center"><code>JavaScript • Python</code></td>
+      <td align="center"><code>QA &amp; Regression Mindset</code></td>
+      <td align="center"><code>Query Optimization</code></td>
+      <td align="center"><code>Git • GitHub • Scrum</code></td>
+    </tr>
+  </tbody>
+</table>
 
 <br/>
 
 <table>
   <tr>
-    <td width="55%" valign="top">
-      <div align="left">
-        <h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="24" /> <code>System.Initialize(Lino_Sanchez)</code></h3>
-        <p>
-          Ingeniero de Software <strong>Full Stack</strong> especializado en la construcción de <strong>plataformas distribuidas, APIs asíncronas de alta velocidad</strong> y experiencias web reactivas de última generación.
-        </p>
-        <p>
-          Fusiono el poder de <strong>Python & FastAPI</strong> con la reactividad modular de <strong>Vue 3</strong>, incorporando procesamiento geoespacial avanzado (<strong>GIS</strong>) y modelos de <strong>Visión Artificial</strong> para resolver retos de ingeniería complejos.
-        </p>
+    <td width="52%" valign="top">
+      <h3>💻 <code>System.Initialize(Lino_Sanchez)</code></h3>
+      <p>
+        Desarrollador de Software <strong>Full Stack</strong> con experiencia en el diseño, construcción y despliegue de aplicaciones web para los sectores tecnológico y financiero.
+      </p>
+      <p>
+        Especializado en interfaces reactivas con <strong>Vue.js y PrimeVue</strong>, servicios backend en <strong>Node.js (Express) y Python</strong>, y modelado de bases de datos relacionales (<strong>MariaDB y PostgreSQL</strong>), respaldado por experiencia previa en aseguramiento de calidad (QA) bancario y despliegue de contenedores con <strong>Docker en Linux</strong>.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/STATUS-READY_TO_DEPLOY-00E5FF?style=for-the-badge&labelColor=0B131E" alt="Status" />
+        <img src="https://img.shields.io/badge/CODE_STYLE-CLEAN_MODULAR-0077B5?style=for-the-badge&labelColor=0B131E" alt="Code Style" />
         <br/>
-        <div>
-          <img src="https://img.shields.io/badge/STATUS-READY_TO_DEPLOY-00e5ff?style=for-the-badge&logoColor=040D1A&color=040D1A&labelColor=00e5ff" />
-          <img src="https://img.shields.io/badge/CODE_STYLE-CLEAN_SOLID-007ACC?style=for-the-badge&logoColor=white&color=040D1A&labelColor=007ACC" />
-          <img src="https://img.shields.io/badge/LOCATION-COLOMBIA_%F0%9F%87%A8%F0%9F%87%B4-38bdf8?style=for-the-badge&logoColor=white&color=040D1A&labelColor=082f49" />
-        </div>
-      </div>
+        <img src="https://img.shields.io/badge/LOCATION-BOGOTÁ,_COLOMBIA_🇨🇴-1E293B?style=for-the-badge&labelColor=0B131E" alt="Location" />
+      </p>
     </td>
-    <td width="45%" valign="top">
-      <div align="left">
-        <h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="24" /> <code>Performance & Capabilities</code></h3>
-        
+    <td width="48%" valign="top">
+      <h3>⚙️ <code>Performance &amp; Capabilities</code></h3>
+
 ```yaml
-⚡ Backend Latency:   [ Low / Async First ]
-✨ Frontend Speed:    [ Vite + Composition API ]
-🗺️ Spatial Queries:   [ Real-Time GeoJSON / GIS ]
-👁️ Vision Processing: [ Face-API Stream Detect ]
-🐳 Container Health:  [ 100% Docker Isolated ]
+⚡ Frontend Stack:   [ Vue.js + PrimeVue + PrimeFlex ]
+🚀 Backend & APIs:   [ Node.js / Express & Python ]
+🗄️ Data Layer:       [ MariaDB / PostgreSQL / SQL ]
+🛡️ Quality Mindset:  [ Banking QA & Clean Code ]
+🐳 Container Health: [ Docker & Linux Isolated ]
+🔄 Methodology:      [ Agile Scrum & Automation ]
